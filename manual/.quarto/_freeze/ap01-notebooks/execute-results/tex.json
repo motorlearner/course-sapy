@@ -1,0 +1,11 @@
+{
+  "hash": "a3a847d276218591b2301876d1228641",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "# Basics\n\n## Assignment\n\n```{.python}\nname = value\n```\n\n## Imports\n\n::: {.cell execution_count=1}\n``` {.python .cell-code}\nimport platform\nmyos = platform.system()\nprint(myos)\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDarwin\n```\n:::\n:::\n\n\n::: {.cell execution_count=2}\n``` {.python .cell-code}\nimport platform as pltf\nmyos = pltf.system()\nprint(myos)\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDarwin\n```\n:::\n:::\n\n\n::: {.cell execution_count=3}\n``` {.python .cell-code}\nfrom platform import system\nmyos = system()\nprint(myos)\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDarwin\n```\n:::\n:::\n\n\n::: {.cell execution_count=4}\n``` {.python .cell-code}\nfrom platform import system as syst\nmyos = syst()\nprint(myos)\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nDarwin\n```\n:::\n:::\n\n\n## Types\n\n\n### Scalar Types\n\n### Container Types\n\n### Copy\n\n## Indexing\n\n## Operators and Functions\n\n",
+    "supporting": [
+      "ap01-notebooks_files/figure-pdf"
+    ],
+    "filters": []
+  }
+}

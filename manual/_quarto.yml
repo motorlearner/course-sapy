@@ -1,0 +1,40 @@
+project:
+  type: book
+
+book:
+  title: "Course Manual"
+  subtitle: "Signal Processing and Python"
+  output-file: "manual"
+  author: "Aslan Bellmann"
+  date: "2/15/2026"
+  chapters:
+    - index.qmd
+    - ch01-basics.qmd
+  appendices: 
+    - ap01-running.qmd
+    - ap02-writing.qmd
+
+execute: 
+  error: true
+  echo: true
+  output: true
+
+format:
+  html:
+    respect-user-color-scheme: true
+    theme:
+      light: [flatly, style.scss]
+      dark:  [darkly, style.scss]
+    toc: true
+    toc-depth: 4
+    number-depth: 3
+    code-annotations: hover
+    code-copy: false
+  pdf:
+    documentclass: scrreprt
+    number-depth: 2
+
+filters: 
+  - pyodide
+
+jupyter: python3

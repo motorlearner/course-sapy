@@ -1,0 +1,26 @@
+{
+  "index.qmd": {
+    "index.html": "9e643699"
+  },
+  "intro.qmd": {
+    "intro.html": "ed2ca327"
+  },
+  "summary.qmd": {
+    "summary.html": "987ad7b1"
+  },
+  "references.qmd": {
+    "references.html": "d7fd986d"
+  },
+  "ch01-basics.qmd": {
+    "ch01-basics.html": "7404979a"
+  },
+  "ap01-notebooks.qmd": {
+    "ap01-notebooks.html": "3396bd60"
+  },
+  "ap01-running.qmd": {
+    "ap01-running.html": "62c4b2a2"
+  },
+  "ap02-writing.qmd": {
+    "ap02-writing.html": "603205f9"
+  }
+}

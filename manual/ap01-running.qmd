@@ -1,0 +1,9 @@
+# Running Code
+
+
+:::{.content-visible when-format="html"}
+Try it out yourself:
+```{pyodide-python}
+print("Hello world!")
+```
+:::

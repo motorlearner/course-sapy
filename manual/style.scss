@@ -1,0 +1,7 @@
+/*-- scss:defaults --*/
+.code-annotation-tip-content > code,
+dd code:not(.sourceCode) {
+  background-color: var(--bs-code-bg);
+  padding: .2em;
+  border-radius: .25rem; /* Optional: matches standard bs styling */
+}
