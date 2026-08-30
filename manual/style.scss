@@ -5,3 +5,7 @@ dd code:not(.sourceCode) {
   padding: .2em;
   border-radius: .25rem; /* Optional: matches standard bs styling */
 }
+
+mjx-math .mjx-mathtt {
+  font-size: 45% !important;
+}

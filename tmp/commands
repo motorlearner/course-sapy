@@ -1,0 +1,4 @@
+
+otter generate -t tests -o ./autograder.zip
+
+otter grade -n "somename"  --ext py -a autograder.zip ./submissions

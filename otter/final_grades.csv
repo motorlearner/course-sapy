@@ -1,0 +1,8 @@
+file,q1,q2,q3,total_points_earned,percent_correct,grading_status
+points-per-question,1.0,1.0,1.0,3.0,1.0,--
+demo-fails1.ipynb,0.6666666666666666,1.0,0.5,2.1666666666666665,0.7222,Completed
+demo-fails2.ipynb,1.0,0.0,0.5,1.5,0.5,Completed
+demo-fails2Hidden.ipynb,1.0,0.5,0.5,2.0,0.6667,Completed
+demo-fails3.ipynb,1.0,1.0,0.25,2.25,0.75,Completed
+demo-fails3Hidden.ipynb,1.0,1.0,0.5,2.5,0.8333,Completed
+demo-passesAll.ipynb,1.0,1.0,0.5,2.5,0.8333,Completed
